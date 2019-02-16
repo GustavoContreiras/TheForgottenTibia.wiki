@@ -1,4 +1,4 @@
-# The Forgotten Tibia Server Wiki
+# The Forgotten Tibia Wiki
 
 Here you will find informations needed to understand how things work between client and server and customize your game as you want.
 
