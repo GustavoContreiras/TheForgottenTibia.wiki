@@ -5,7 +5,7 @@ Here you will find informations needed to understand how things work between cli
 - [Auto Loot](https://github.com/GustavoContreiras/TheForgottenTibia/wiki/Auto-Loot)
 - [Bleeding Effect](https://github.com/GustavoContreiras/TheForgottenTibia/wiki/Bleeding-Effect)
 - [Blessings]()
-- [Character Mastery Window and Skills](https://github.com/GustavoContreiras/TheForgottenTibia/wiki/Character-Mastery-Window-and-Skills)
+- [Character Mastery window and Skills](https://github.com/GustavoContreiras/TheForgottenTibia/wiki/Character-Mastery-Window-and-Skills)
 - [Critical Hit](https://github.com/GustavoContreiras/TheForgottenTibia/wiki/Critical-Hit)
 - [Dual Wield](https://github.com/GustavoContreiras/TheForgottenTibia/wiki/Dual-Wield)
 - [Guide NPC]()
