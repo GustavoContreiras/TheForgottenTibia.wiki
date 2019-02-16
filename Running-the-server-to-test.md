@@ -8,7 +8,7 @@
 
 ### Test with client:
 - Download and install/extract Tibia 10.98.
-- Put the Tibia.spr and Tibia.dat files on Client/data/things/1098/ folder.
+- Copy Tibia.spr and Tibia.dat files on Client/data/things/1098/ folder.
 - Run the client.
 - Login with 0/0 (God) or 1/1 (No Build starter character).
 
