@@ -5,5 +5,5 @@
 `<melee id="2413" script="bleeding_effect.lua" /> <!-- Broadsword -->`
 
 ## Changing bleeding effect damage:
-- Go to _TheForgottenTibiaServer/data/weapons/scripts/_ and open bleeding_effect.lua_ with notepad
+- Go to _TheForgottenTibiaServer/data/weapons/scripts/_ and open _bleeding_effect.lua_ with notepad
 - Change _damage formula_
