@@ -1,0 +1,9 @@
+## Adding bleeding effect to weapon:
+- Go to _TheForgottenTibiaServer/data/weapons/_ and open _weapons.xml_ with notepad
+- Set the bleeding_effect.lua script to the weapon you want:
+
+`<melee id="2413" script="bleeding_effect.lua" /> <!-- Broadsword -->`
+
+## Changing bleeding effect damage:
+- Go to _TheForgottenTibiaServer/data/weapons/scripts/_ and open bleeding_effect.lua_ with notepad
+- Change _damage formula_
