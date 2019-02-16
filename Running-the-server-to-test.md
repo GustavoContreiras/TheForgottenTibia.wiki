@@ -1,7 +1,7 @@
 ### Download the [repository](https://github.com/GustavoContreiras/TheForgottenTibia/archive/master.zip)
 
 ### Run the server:
-- Run your local database (you can use Xampp), create a new database, import the _schema.sql_ file.
+- Run Apache and MySQL services (you can use Xampp), create a new database, import the _schema.sql_ file.
 - Configure the config.lua to match your database.
 - Unzip the map on _Server/data/world/_ folder.
 - Run the server.
