@@ -7,3 +7,7 @@
 ## Changing bleeding effect damage:
 - Go to _TheForgottenTibiaServer/data/weapons/scripts/_ and open _bleeding_effect.lua_ with notepad
 - Change _damage formula_
+
+## Changing bleeding effect damage:
+- Go to _TheForgottenTibiaServer/data/weapons/scripts/_ and open _bleeding_effect.lua_ with notepad
+- Increasing the 25 value in `if math.random(1, 100) <= 25 then` will make it easier to make bleeding
