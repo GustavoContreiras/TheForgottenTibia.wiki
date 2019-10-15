@@ -5,8 +5,8 @@ Here you will find informations needed to understand how things work between cli
 - Compiling the Client on Windows  
 
 Download [theforgottentibia-dependencies.7z](http://www.mediafire.com/file/cj32dp5ys91qoxa/theforgottentibia-dependencies.7z/file)  
-Open ```Client/vc14/TheForgottenTibia.sln``` with ```Microsoft Visual Studio 2017```.  
-Retarget solution to ```v141``` and ```10.0.16299.0```.  
+Open ```Client/vc14/TheForgottenTibia.sln``` with Microsoft Visual Studio 2017.  
+Retarget solution to v141 and 10.0.16299.0.  
 Compile it.  
 
 - [Auto Loot](https://github.com/GustavoContreiras/TheForgottenTibia/wiki/Auto-Loot)
