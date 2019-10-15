@@ -22,5 +22,4 @@ Compile it
 - [Screen with one more tile](https://github.com/GustavoContreiras/TheForgottenTibia/wiki/Screen-with-one-more-tile)
 - [Spacebar Atttack](https://github.com/GustavoContreiras/TheForgottenTibia/wiki/Spacebar-Attack)
 - [Spells](https://github.com/GustavoContreiras/TheForgottenTibia/wiki/Spells)
-- [Tutorial Windows](https://github.com/GustavoContreiras/TheForgottenTibia/wiki/Tutorial-Windows)
 - [Titles](https://github.com/GustavoContreiras/TheForgottenTibia/wiki/Titles)
